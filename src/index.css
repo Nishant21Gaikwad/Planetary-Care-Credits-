@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --color-eco-50: #F0FDF4;
+  --color-eco-100: #DCFCE7;
+  --color-eco-200: #BBF7D0;
+  --color-eco-300: #86EFAC;
+  --color-eco-400: #4ADE80;
+  --color-eco-500: #22C55E;
+  --color-eco-600: #16A34A;
+  --color-eco-700: #15803D;
+  --color-eco-800: #166534;
+  --color-eco-900: #14532D;
+  --color-eco-950: #052E16;
+  
+  --color-surface-50: #FAFAFA;
+  --color-surface-100: #F4F4F5;
+  --color-surface-200: #E4E4E7;
+  --color-surface-300: #D4D4D8;
+  --color-surface-800: #27272A;
+  --color-surface-900: #18181B;
+  --color-surface-950: #09090B;
+}
+
+body {
+  @apply bg-surface-950 text-surface-50 antialiased selection:bg-eco-500 selection:text-white;
+}
+
+/* Scrollbar styles */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-surface-800 rounded-full border-[2px] border-solid border-surface-950;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-surface-300;
+}

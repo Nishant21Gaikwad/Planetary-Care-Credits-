@@ -1,0 +1,6 @@
+{
+  "name": "PCC Footprint Trackr",
+  "description": "Carbon footprint awareness platform to understand, track, and reduce environmental impact through Planetary Care Credits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
